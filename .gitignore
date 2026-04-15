@@ -1,0 +1,14 @@
+# Credenciales — NUNCA subir
+.env
+
+# Transcripts y post-mortems (son personales)
+transcripts/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
